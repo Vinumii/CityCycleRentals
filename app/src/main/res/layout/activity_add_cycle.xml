@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main"
+    android:background="@drawable/gra_back_2"
+    tools:context=".AdminInterfaces.AddCycleActivity">
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/headingaddrecipe"
+        style="@style/TextAppearance.Material3.HeadlineMedium"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="45dp"
+        android:shadowColor="@color/md_theme_scrim"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="5"
+        android:textAlignment="center"
+        android:text="ADD ROOM"
+        android:textSize="32sp"
+        android:textColor="#6d483d"
+        android:textFontWeight="700"
+        app:fontFamily="@font/merienda_bold"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="20dp"
+        android:layout_marginTop="100dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:cardCornerRadius="30dp"
+        style="@style/GlassMorphismCard2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/headingaddrecipe"
+        app:layout_constraintHorizontal_bias="0.5">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="0dp"
+            android:padding="5dp"
+            android:background="@drawable/gra_back_2"
+            android:scrollbars="none">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/cycle_image_add"
+                    android:layout_width="200dp"
+                    android:layout_height="150dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/add_photo_alternate_24px"
+                    android:scaleType="fitCenter"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:shapeAppearanceOverlay="@style/RoundedSquare"
+                    app:strokeColor="#531503"
+                    app:strokeWidth="2dp" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/cycleNameAddInputLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="36dp"
+                    android:hint="Cycle Name"
+                    android:paddingTop="2dp"
+                    android:background="@drawable/border_radius_1"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/cycle_image_add">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/cycle_name_add"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textFontWeight="700"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:background="@drawable/border_radius"
+                        android:layout_marginStart="1dp"
+                        android:layout_marginEnd="1dp"
+                        android:layout_marginBottom="1dp"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/cycleDescriptionAddInputLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:hint="Cycle Description"
+                    android:paddingTop="2dp"
+                    android:background="@drawable/border_radius_1"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/cycleNameAddInputLayout">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/cycle_description_add"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textFontWeight="700"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:background="@drawable/border_radius"
+                        android:layout_marginStart="1dp"
+                        android:layout_marginEnd="1dp"
+                        android:layout_marginBottom="1dp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/cyclePriceAddInputLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:hint="Cycle Price"
+                    android:paddingTop="2dp"
+                    android:background="@drawable/border_radius_1"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/cycleDescriptionAddInputLayout">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/cycle_price_add"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textFontWeight="700"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:background="@drawable/border_radius"
+                        android:layout_marginStart="1dp"
+                        android:layout_marginEnd="1dp"
+                        android:layout_marginBottom="1dp"
+                        android:inputType="number"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <androidx.appcompat.widget.AppCompatSpinner
+                    android:id="@+id/Cycle_type_Spinner_add"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:padding="5dp"
+                    android:background="@drawable/border_radius_1"
+                    app:layout_constraintTop_toBottomOf="@+id/cyclePriceAddInputLayout"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent" />
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="2dp"
+                    app:tint="#531503"
+                    android:src="@drawable/arrow_drop_down_24px"
+                    android:layout_gravity="center_vertical"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/Cycle_type_Spinner_add"
+                    app:layout_constraintBottom_toBottomOf="@id/Cycle_type_Spinner_add" />
+
+                <androidx.appcompat.widget.AppCompatSpinner
+                    android:id="@+id/Rental_station_Spinner_add"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:padding="5dp"
+                    android:background="@drawable/border_radius_1"
+                    app:layout_constraintTop_toBottomOf="@+id/Cycle_type_Spinner_add"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent" />
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="2dp"
+                    app:tint="#531503"
+                    android:src="@drawable/arrow_drop_down_24px"
+                    android:layout_gravity="center_vertical"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/Rental_station_Spinner_add"
+                    app:layout_constraintBottom_toBottomOf="@id/Rental_station_Spinner_add" />
+
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/cycle_detail_text_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="20dp"
+                    android:textSize="20dp"
+                    android:fontFamily="@font/merienda_bold"
+                    android:textStyle="bold"
+                    android:textFontWeight="700"
+                    android:text="Cycle Details"
+                    android:textColor="#6d483d"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/Rental_station_Spinner_add" />
+
+                <LinearLayout
+                    android:id="@+id/cycle_detail_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    app:layout_constraintBottom_toTopOf="@+id/add_cycle_detail_button"
+                    app:layout_constraintTop_toBottomOf="@id/cycle_detail_text_view" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/add_cycle_detail_button"
+                    android:layout_width="wrap_content"
+                    android:layout_height="50dp"
+                    android:text="Add Cycle Details"
+                    android:layout_marginTop="28dp"
+                    android:textSize="20sp"
+                    android:fontFamily="@font/poppins_bold"
+                    android:background="@drawable/gra_back_3"
+                    app:backgroundTint="@null"
+                    android:shadowColor="#000000"
+                    android:shadowDx="2"
+                    android:shadowDy="2"
+                    android:shadowRadius="20"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/cycle_detail_container" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/add_cycle_button"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:layout_marginStart="0dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="10dp"
+                    android:layout_marginEnd="0dp"
+                    android:text="Add Cycle"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/add_cycle_detail_button"
+                    android:textColor="@color/white"
+                    android:shadowColor="#000000"
+                    android:shadowDx="2"
+                    android:shadowDy="2"
+                    android:shadowRadius="20"
+                    android:paddingTop="0dp"
+                    android:paddingBottom="0dp"
+                    android:elevation="100dp"
+                    android:translationZ="100dp"
+                    android:background="@drawable/gra_back_1"
+                    android:fontFamily="@font/poppins_bold"
+                    app:backgroundTint="@null"
+                    android:textSize="30sp" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </ScrollView>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

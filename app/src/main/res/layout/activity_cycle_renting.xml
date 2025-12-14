@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gra_back_2"
+    tools:context=".CustomerInterfaces.CycleRentingActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/gra_back_2"
+            android:padding="5dp">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/cycle_image_customer_date_pick_reserving"
+                android:layout_width="match_parent"
+                android:layout_height="220dp"
+                android:scaleType="fitCenter"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:strokeWidth="2dp"
+                app:strokeColor="@color/black"
+                android:background="@color/white"
+                app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.RoundedSquare"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/cycle_name_customer_date_pick_reserving"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginTop="10dp"
+                android:text="Cycle Name"
+                android:textFontWeight="700"
+                android:shadowColor="@color/md_theme_scrim"
+                android:shadowDx="3"
+                android:shadowDy="3"
+                android:shadowRadius="3"
+                app:fontFamily="@font/amaranth_bold"
+                android:textSize="24sp"
+                android:textColor="#7b301a"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/cycle_image_customer_date_pick_reserving" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cycle_price_card_view_customer_date_pick_reserving"
+                style="@style/GlassMorphismCard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="8dp"
+                android:elevation="10dp"
+                app:cardCornerRadius="10dp"
+                app:layout_constraintTop_toBottomOf="@id/cycle_name_customer_date_pick_reserving"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginEnd="10dp">
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/rupee_symbol_image_cycle_date_pick_reserving"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/price_tag_svgrepo_com"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.RoundView" />
+
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/cycle_reserving_price_customer_date_pick_reserving"
+                    style="@style/TextAppearance.Material3.BodySmall"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="42dp"
+                    android:layout_marginEnd="10dp"
+                    android:layout_marginTop="9dp"
+                    android:layout_marginBottom="9dp"
+                    android:drawablePadding="5dp"
+                    android:text="200.00"
+                    android:textColor="#531503"
+                    android:shadowColor="#000000"
+                    android:shadowDx="2"
+                    android:shadowDy="2"
+                    android:shadowRadius="1"
+                    android:fontFamily="@font/poppins_bold"
+                    android:textStyle="bold"
+                    android:textSize="17sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/rupee_symbol_image"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/cycle_all_booked_message"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginTop="20dp"
+                android:text="This Date is already rented out. Please choose another date"
+                android:textFontWeight="700"
+                android:shadowColor="@color/md_theme_scrim"
+                android:shadowDx="1"
+                android:shadowDy="1"
+                android:shadowRadius="1"
+                app:fontFamily="@font/hammersmith_one_regular"
+                android:textSize="12sp"
+                android:textColor="#b75535"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toStartOf="parent"
+                android:textAlignment="center"
+                app:layout_constraintTop_toBottomOf="@id/cycle_price_card_view_customer_date_pick_reserving" />
+
+            <GridLayout
+                android:id="@+id/grid_view_cycle_rental_slot"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:columnCount="4"
+                android:padding="8dp"
+                android:rowCount="12"
+                android:useDefaultMargins="true"
+                app:layout_constraintTop_toBottomOf="@id/cycle_all_booked_message" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/CycleSpotDatePickInputLayoutDatePickReserving"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="30dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/border_radius"
+                app:boxStrokeColor="#FFFFFF"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/grid_view_cycle_rental_slot"
+                app:layout_constraintHorizontal_bias="0.0">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/cycle_reserving_date_pick_edit_text_field_reserving"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/border_radius"
+                    android:hint="Selected Date"
+                    android:inputType="date" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/cycle_all_booked_guidance_message"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginTop="20dp"
+                android:text="The Rental is for One Day Only!"
+                android:textFontWeight="700"
+                android:shadowColor="@color/md_theme_scrim"
+                android:shadowDx="1"
+                android:shadowDy="1"
+                android:shadowRadius="1"
+                app:fontFamily="@font/hammersmith_one_regular"
+                android:textSize="12sp"
+                android:textColor="#ff3e00"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toStartOf="parent"
+                android:textAlignment="center"
+                app:layout_constraintTop_toBottomOf="@id/CycleSpotDatePickInputLayoutDatePickReserving" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/date_pick_for_cycle_button_reserving"
+                style="@style/Widget.Material3.Button.OutlinedButton.Icon"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginTop="20dp"
+                android:paddingTop="0dp"
+                android:paddingBottom="0dp"
+                android:paddingStart="10dp"
+                android:paddingEnd="17dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="8dp"
+                android:shadowColor="@color/md_theme_scrim"
+                android:shadowDx="2"
+                android:shadowDy="2"
+                android:shadowRadius="20"
+                android:background="@drawable/gra_back_1"
+                app:backgroundTint="@null"
+                android:fontFamily="@font/poppins_bold"
+                android:text="Confirm Rental"
+                android:textSize="30sp"
+                android:textColor="@color/md_theme_onSecondary"
+                app:layout_constraintTop_toBottomOf="@id/cycle_all_booked_guidance_message"
+                app:layout_constraintStart_toStartOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

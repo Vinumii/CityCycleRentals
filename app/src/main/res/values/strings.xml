@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">CityCycleRentals</string>
+    <string name="already_have_an_account_sign_in">Already Have an Account? Sign In</string>
+    <string name="do_not_have_an_account_sign_up">Do Not Have an Account? Sign Up</string>
+</resources>

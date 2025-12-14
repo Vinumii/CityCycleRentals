@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Define a 30dp bottom margin -->
+    <dimen name="margin_bottom_for_recycler_views">50dp</dimen>
+</resources>

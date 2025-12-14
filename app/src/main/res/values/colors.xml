@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="translucent_white">#90FFFFFF</color>
+    <color name="light_gray">#D3D3D3</color>
+    <color name="md_theme_scrim">#000000</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_onErrorContainer">#410002</color>
+</resources>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CustomerInterfaces.CustomerProfileActivity"
+    android:gravity="center_vertical"
+    android:background="@drawable/gra_back_2">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/edit_customer_profile_button"
+            style="@style/Widget.Material3.Button.OutlinedButton.Icon"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:paddingTop="0dp"
+            android:paddingBottom="0dp"
+            android:paddingStart="10dp"
+            android:paddingEnd="17dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginTop="50dp"
+            android:shadowColor="@color/md_theme_scrim"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="20"
+            android:background="@drawable/gra_back_3"
+            app:backgroundTint="@null"
+            android:fontFamily="@font/poppins_bold"
+            android:text="Edit Profile"
+            android:textSize="20sp"
+            android:textColor="@color/md_theme_onSecondary"
+            app:icon="@drawable/baseline_edit_24"
+            app:iconTint="#531503"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/customer_profile_edit"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="20dp"
+            android:scaleType="fitCenter"
+            app:strokeWidth="2dp"
+            app:strokeColor="#531503"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/edit_customer_profile_button"
+            app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.RoundView" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/nameTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#992a07"
+            android:shadowColor="@color/md_theme_scrim"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="2"
+            app:layout_constraintTop_toBottomOf="@id/customer_profile_edit"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="8dp"
+            android:textAlignment="center"
+            tools:text="User Name" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/emailTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textSize="28sp"
+            android:textColor="#815c50"
+            android:textStyle="italic|bold"
+            android:shadowColor="@color/md_theme_scrim"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="2"
+            app:layout_constraintTop_toBottomOf="@id/nameTextView"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="8dp"
+            android:textAlignment="center"
+            tools:text="somebody@gmail.com" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_img"
+    tools:context=".MainActivity">
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/login_btn_welcome_page"
+        android:layout_width="180dp"
+        android:layout_height="56dp"
+        android:layout_marginBottom="10dp"
+        app:backgroundTint="@null"
+        android:textColor="@color/white"
+        android:text="Login"
+        app:strokeWidth="1dp"
+        app:strokeColor="@color/black"
+        android:textSize="29sp"
+        android:backgroundTint="#733720"
+        android:shadowColor="#000000"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="20"
+        android:elevation="100dp"
+        android:translationZ="100dp"
+        android:paddingTop="0dp"
+        android:paddingBottom="0dp"
+        android:layout_marginStart="30dp"
+        android:fontFamily="@font/poppins_bold"
+        app:layout_constraintBottom_toTopOf="@+id/register_btn_welcome_page"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/register_btn_welcome_page"
+        android:layout_width="180dp"
+        android:layout_height="56dp"
+        android:layout_marginBottom="30dp"
+        app:backgroundTint="@null"
+        android:textColor="@color/white"
+        android:text="Register"
+        app:strokeWidth="1dp"
+        app:strokeColor="@color/black"
+        android:textSize="29sp"
+        android:backgroundTint="#733720"
+        android:shadowColor="#000000"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="20"
+        android:elevation="100dp"
+        android:translationZ="100dp"
+        android:paddingTop="0dp"
+        android:paddingBottom="0dp"
+        android:layout_marginStart="30dp"
+        android:fontFamily="@font/poppins_bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
